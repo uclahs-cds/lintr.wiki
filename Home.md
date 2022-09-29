@@ -5,6 +5,8 @@ Welcome to the lintr wiki!
 #### Configuration 
 Configure linter rules to use in `.lintr`. 
 This is where you specify linter parameters when not using the defaults. You can also disable default linters.
+<br>&emsp;_Note: See [r-lib/lintr vignettes](https://cran.r-project.org/web/packages/lintr/vignettes/lintr.html)_
+
 
 #### Running lintr from local directory
 
