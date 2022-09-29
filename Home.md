@@ -2,10 +2,11 @@ Welcome to the lintr wiki!
 
 ## Usage
 
-### Configuration 
-Configure linter rules to use in `.lintr`
+#### Configuration 
+Configure linter rules to use in `.lintr`. 
+This is where you specify linter parameters when not using the defaults. You can also disable default linters.
 
-### Running lintr from local directory
+#### Running lintr from local directory
 
 1. Install `devtools` package in conda/mamba
 2. Start R and install `lintr` from local development folder 
