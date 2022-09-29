@@ -4,8 +4,6 @@ Welcome to the lintr wiki!
 
 Configure linter rules to use in `.lintr`
 
-## Testing
-
 ### Running lintr from local directory
 
 1. Install `devtools` package in conda/mamba
