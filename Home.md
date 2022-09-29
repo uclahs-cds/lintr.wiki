@@ -2,6 +2,7 @@ Welcome to the lintr wiki!
 
 ## Usage
 
+### Configuration 
 Configure linter rules to use in `.lintr`
 
 ### Running lintr from local directory
@@ -11,7 +12,7 @@ Configure linter rules to use in `.lintr`
 ```
 devtools::install("/absolute/path/to/lintr")
 ```
-3. While in lintr folder run `lintr` in current directory
+3. To run `lintr` in current directory:
 ```
 lintr::lint_package(path = ".")
 ```
