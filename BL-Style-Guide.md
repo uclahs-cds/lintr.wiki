@@ -37,6 +37,16 @@ for (i in 1:10) {
 	}
 ```
 
+#### Not-so-good Example:
+```
+for (i in 1:10)
+{   # move up to end of previous line
+    x <- i + 5 # add space after i and add a semicolon
+    input.matrix <- matrix(rep(x, i), 2, TRUE);
+    # arguments should be on a separate line, 'keyword' arguments should be used rather than 'positional' arguments
+}   # * add tab indentation here
+```
+
 ## Naming Conventions
 
 - Variable and function names MUST:
