@@ -24,7 +24,10 @@ lintr::lint_package(path = ".")
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
 
-Add linter to DESCRIPTION under the `Collate` field 
+
+Notes:
+- Add linter to DESCRIPTION under the `Collate` field 
+- Configure linters for `lint-changed-files` workflow in `.lintr_new`
 
 
 ## Testing
