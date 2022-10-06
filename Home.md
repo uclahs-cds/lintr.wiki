@@ -27,6 +27,7 @@ Resources:
 
 Notes:
 - Add linter to DESCRIPTION under the `Collate` field 
+- Add linter to list with tags in `linters.csv`
 
 
 ## Testing
