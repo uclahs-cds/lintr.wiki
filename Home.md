@@ -7,6 +7,8 @@ Configure linter rules to use in `.lintr`.
 This is where you specify linter parameters when not using the defaults. You can also disable default linters.
 <br>&emsp;_Note: See [r-lib/lintr vignettes](https://cran.r-project.org/web/packages/lintr/vignettes/lintr.html)_
 
+Add linter to DESCRIPTION under the `Collate` field 
+
 
 #### Running lintr from local directory
 
@@ -25,4 +27,11 @@ lintr::lint_package(path = ".")
 #### Configuration
 
 Change the linter settings for the tests run in CICD
-`tests/testthat/dummy_packages/package/lintr_test_config`
+```
+tests/testthat/dummy_packages/package/lintr_test_config
+```
+
+Run tests in R using 
+```
+testthat::test_dir("tests")
+```
