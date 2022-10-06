@@ -19,3 +19,10 @@ devtools::install("/absolute/path/to/lintr")
 ```
 lintr::lint_package(path = ".")
 ```
+
+## Testing
+
+#### Configuration
+
+Change the linter settings for the tests run in CICD
+`tests/testthat/dummy_packages/package/lintr_test_config`
