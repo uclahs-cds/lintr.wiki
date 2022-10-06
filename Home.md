@@ -27,7 +27,6 @@ Resources:
 
 Notes:
 - Add linter to DESCRIPTION under the `Collate` field 
-- Configure linters for `lint-changed-files` workflow in `.lintr_new`
 
 
 ## Testing
@@ -43,6 +42,8 @@ Change the linter settings for the tests run in CICD
 ```
 tests/testthat/dummy_packages/package/lintr_test_config
 ```
+
+Configure linters for `lint-changed-files` workflow in `.lintr_new`
 
 ### Local Testing
 
