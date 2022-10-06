@@ -1,5 +1,9 @@
 Welcome to the lintr wiki!
 
+
+**Docs:**
+* [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
+
 ## Usage
 
 #### Configuration 
