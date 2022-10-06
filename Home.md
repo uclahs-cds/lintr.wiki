@@ -37,5 +37,5 @@ tests/testthat/dummy_packages/package/lintr_test_config
 
 Run tests in R using 
 ```
-testthat::test_dir("tests")
+testthat::test_local("tests")'
 ```
