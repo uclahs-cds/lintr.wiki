@@ -28,6 +28,7 @@ Resources:
 Notes:
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
+- Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
 
 
 ## Testing
