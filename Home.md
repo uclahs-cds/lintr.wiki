@@ -23,6 +23,7 @@ lintr::lint_package(path = ".")
 
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
+* [language grammar](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
 
 
 Notes:
