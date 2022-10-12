@@ -18,7 +18,7 @@
 - Each line of code should **end with a semi-colon** (except for lines with a closing curly bracket `}`)
 - Use `<-` for variable/function assignment (not `=`)
 - Use **single quotes** whenever possible (`'` instead of `"`)
-- Use "Yoda conditions" in general 
+- Use ["Yoda conditions"](https://en.wikipedia.org/wiki/Yoda_conditions) in general 
     - i.e) you should use (`constant == variable`) rather than (`variable == constant`) in any conditional statement, as part of safe programming. 
     - For example, (`1 == x`) is preferred to (`x == 1`).
     - If you make a typo, (`x = 1`) is a syntactically valid statement, while (`1 = x`) is not (so an error will be thrown and you’ll be able to fix the typo)
