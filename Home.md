@@ -28,7 +28,7 @@ Resources:
 
 Notes:
 - Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
-- Update the function name in the new linter if you modified a linter file
+- Update the function name in the `new_linter.R` and its `test-new_linter.R` if you modified a linter file
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
 - Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
