@@ -27,7 +27,7 @@ Resources:
 
 
 Notes:
-- Add/update `@evalRd rd_tags("LINTER_NAME")` to the `R/new_linter.R` file
+- Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
 - Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
