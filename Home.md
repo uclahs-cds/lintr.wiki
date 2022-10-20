@@ -23,7 +23,7 @@ lintr::lint_package(path = ".")
 
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
-* [XPath](https://developer.mozilla.org/en-US/docs/Web/XPath/Functions)
+* [XPath Reference](https://developer.mozilla.org/en-US/docs/Web/XPath)
 
 More Details:
 * [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
