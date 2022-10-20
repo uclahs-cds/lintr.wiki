@@ -44,6 +44,25 @@ parse_data1 <- parse(text = "a <- 1")
 xml_data1 <- xmlparsedata::xml_parse_data(parse_data1)
 ```
 
+After cleaning up xml string:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<exprlist>
+  <expr line1="1" col1="1" line2="1" col2="6" start="8" end="13">
+    <expr line1="1" col1="1" line2="1" col2="1" start="8" end="8">
+      <symbol line1="1" col1="1" line2="1" col2="1" start="8" end="8">a
+      </symbol>
+    </expr>
+    <left_assign line1="1" col1="3" line2="1" col2="4" start="10" end="11">&lt;-
+    </left_assign>
+    <expr line1="1" col1="6" line2="1" col2="6" start="13" end="13">
+      <num_const line1="1" col1="6" line2="1" col2="6" start="13" end="13">1
+      </num_const>
+    </expr>
+  </expr>
+</exprlist>
+```
+
 Additional Reading:
 * [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
 
