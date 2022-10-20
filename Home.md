@@ -25,15 +25,27 @@ Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
 * [XPath Reference](https://developer.mozilla.org/en-US/docs/Web/XPath)
 
-More Details:
-* [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
-
 Notes:
 - Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
 - Update the function name in the `new_linter.R` and its `test-new_linter.R` if you modified a linter file
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
 - Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
+
+
+### Getting parse data and `xml`
+
+1. use `parse` function to parse expression or file
+```
+parse_data1 <- parse(text = "a <- 1")
+```
+2. use `xmlparsedata::xml_parse_data` function to parse into xml
+```
+xml_data1 <- xmlparsedata::xml_parse_data(parse_data1)
+```
+
+Additional Reading:
+* [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
 
 
 ## Testing
