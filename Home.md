@@ -50,13 +50,16 @@ After cleaning up xml string:
 <exprlist>
   <expr line1="1" col1="1" line2="1" col2="6" start="8" end="13">
     <expr line1="1" col1="1" line2="1" col2="1" start="8" end="8">
-      <symbol line1="1" col1="1" line2="1" col2="1" start="8" end="8">a
+      <symbol line1="1" col1="1" line2="1" col2="1" start="8" end="8">
+        a
       </symbol>
     </expr>
-    <left_assign line1="1" col1="3" line2="1" col2="4" start="10" end="11">&lt;-
+    <left_assign line1="1" col1="3" line2="1" col2="4" start="10" end="11">
+      &lt;-
     </left_assign>
     <expr line1="1" col1="6" line2="1" col2="6" start="13" end="13">
-      <num_const line1="1" col1="6" line2="1" col2="6" start="13" end="13">1
+      <num_const line1="1" col1="6" line2="1" col2="6" start="13" end="13">
+        1
       </num_const>
     </expr>
   </expr>
