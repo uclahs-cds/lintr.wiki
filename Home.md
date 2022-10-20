@@ -24,6 +24,7 @@ lintr::lint_package(path = ".")
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
 * [XPath Reference](https://developer.mozilla.org/en-US/docs/Web/XPath)
+* [XML Parse Data](https://github.com/r-lib/xmlparsedata#readme)
 
 Notes:
 - Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
@@ -32,35 +33,33 @@ Notes:
 - Add linter to list with tags in `linters.csv`
 - Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
 
+### Getting parse data
 
-### Getting parse data and `xml`
+1. use `utils::getParseData()`
+
+### Getting `xml`
 
 1. use `parse` function to parse expression or file
 ```
 parse_data1 <- parse(text = "a <- 1")
 ```
-2. use `xmlparsedata::xml_parse_data` function to parse into xml
+2. use [`xmlparsedata::xml_parse_data`](https://rdrr.io/cran/xmlparsedata/man/xml_parse_data.html) function to parse into xml
 ```
-xml_data1 <- xmlparsedata::xml_parse_data(parse_data1)
+xml_data1 <- xmlparsedata::xml_parse_data(parse_data1, pretty=TRUE)
 ```
+pretty = TRUE option to pretty-indent the XML output.<br>&ensp;_[r-lib Note:](https://github.com/r-lib/xmlparsedata#readme) This has a small overhead, so if you are parsing large files, I suggest you omit it._
 
-After cleaning up xml string:
+3. `cat` xml data: `cat(xml_data1)` from the "pretty" version
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
 <exprlist>
   <expr line1="1" col1="1" line2="1" col2="6" start="8" end="13">
     <expr line1="1" col1="1" line2="1" col2="1" start="8" end="8">
-      <symbol line1="1" col1="1" line2="1" col2="1" start="8" end="8">
-        a
-      </symbol>
+      <SYMBOL line1="1" col1="1" line2="1" col2="1" start="8" end="8">a</SYMBOL>
     </expr>
-    <left_assign line1="1" col1="3" line2="1" col2="4" start="10" end="11">
-      &lt;-
-    </left_assign>
+    <LEFT_ASSIGN line1="1" col1="3" line2="1" col2="4" start="10" end="11">&lt;-</LEFT_ASSIGN>
     <expr line1="1" col1="6" line2="1" col2="6" start="13" end="13">
-      <num_const line1="1" col1="6" line2="1" col2="6" start="13" end="13">
-        1
-      </num_const>
+      <NUM_CONST line1="1" col1="6" line2="1" col2="6" start="13" end="13">1</NUM_CONST>
     </expr>
   </expr>
 </exprlist>
