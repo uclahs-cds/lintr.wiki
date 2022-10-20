@@ -23,8 +23,10 @@ lintr::lint_package(path = ".")
 
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
-* [language grammar (available tokens)](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
+* [XPath](https://developer.mozilla.org/en-US/docs/Web/XPath/Functions)
 
+More Details:
+* [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
 
 Notes:
 - Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
