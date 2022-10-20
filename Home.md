@@ -24,7 +24,7 @@ lintr::lint_package(path = ".")
 Resources:
 * [Creating New Linters](https://cran.r-project.org/web/packages/lintr/vignettes/creating_linters.html)
 * [XPath Reference](https://developer.mozilla.org/en-US/docs/Web/XPath)
-* [XML Parse Data](https://github.com/r-lib/xmlparsedata#readme)
+* [Parsing Data](https://github.com/r-lib/xmlparsedata#readme)
 
 Notes:
 - Add/update `@evalRd rd_tags("LINTER_NAME")` in the new `R/new_linter.R` file
@@ -35,9 +35,9 @@ Notes:
 
 ### Getting parse data
 
-1. use `utils::getParseData()`
+1. use [`utils::getParseData()`](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/getParseData.html)
 
-### Getting `xml`
+### Getting `xml` tree
 
 1. use `parse` function to parse expression or file
 ```
@@ -66,7 +66,8 @@ pretty = TRUE option to pretty-indent the XML output.<br>&ensp;_[r-lib Note:](ht
 ```
 
 Additional Reading:
-* [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412) 
+* familiarize yourself with concepts related to parsing, levers, etc. See [crafting interpreters](https://craftinginterpreters.com/contents.html)
+* [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412)
 
 
 ## Testing
