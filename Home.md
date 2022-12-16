@@ -1,5 +1,61 @@
 Welcome to the lintr wiki!
 
+## Installation
+
+1. Install `remotes` package in R in conda/mamba
+
+2. Install from GitHub repo
+    - from master/main branch
+    ```
+    Rscript -e 'remotes::install_github("uclahs-cds/lintr)'
+    ```
+    - install a specific branch/tag. use if changes not merged.
+    ```
+    Rscript -e 'remotes::install_github("uclahs-cds/lintr@mbjordan-linter-quotes")'
+    ```
+
+3. Add `.lintr` config from repo for settings to HOME or Project parent directory
+
+
+### VS Code
+
+1. Follow above instructions to install our lintr.
+
+2. Install additional vs code dependencies using mamba/conda
+(radian is optional)
+```
+conda activate r_env
+mamba install radian
+mamba install r-languageserver
+```
+
+#### Configure `settings.json`
+
+##### Mac
+replace with your username. use normal R path for `r.rterm.mac` if you didn't install radian.
+```
+    "r.rpath.mac": "/Users/<username>/miniconda3/envs/r_env/bin/R",
+    "r.rterm.mac": "/Users/<username>/miniconda3/envs/r_env/bin/radian",
+    "r.bracketedPaste": true,
+    "r.plot.useHttpgd": true,
+    "r.alwaysUseActiveTerminal": true,
+    "r.rterm.option": [
+            "--no-save",
+            "--no-restore",
+            "--r-binary=/Users/<username>/miniconda3/envs/r_env/bin/R"
+    ],
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.detectIndentation": false,
+    "editor.renderWhitespace": "all",
+    "indentRainbow.lightIndicatorStyleLineWidth": 4
+```
+
+
+### Rstudio
+
+add `.lintr` file to parent working directory such as /hot/user/<username> instead of home (/mnt/.../<username>). <br>This should cover any subdirectories in this folder whether you use R studio or R.
+
 ## Usage
 
 #### Configuration 
