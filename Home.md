@@ -9,9 +9,9 @@ Welcome to the lintr wiki!
     ```
     Rscript -e 'remotes::install_github("uclahs-cds/lintr)'
     ```
-    - install a specific branch/tag. use if changes not merged.
+    - install a specific branch/tag. use if changes not merged or to install an old release branch.
     ```
-    Rscript -e 'remotes::install_github("uclahs-cds/lintr@mbjordan-linter-quotes")'
+    Rscript -e 'remotes::install_github("uclahs-cds/lintr@BL_v2.0.1.9000")'
     ```
 
 3. Add `.lintr` config from repo for settings to HOME or Project parent directory
