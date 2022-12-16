@@ -9,7 +9,7 @@ Welcome to the lintr wiki!
     ```
     Rscript -e 'remotes::install_github("uclahs-cds/lintr)'
     ```
-    - install a specific branch/tag. use if changes not merged or to install an old release branch.
+    - install a specific branch/tag. use if changes not merged. You can also use it to install an old release branch/tag.
     ```
     Rscript -e 'remotes::install_github("uclahs-cds/lintr@BL_v2.0.1.9000")'
     ```
