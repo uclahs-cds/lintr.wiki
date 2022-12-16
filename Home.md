@@ -54,7 +54,9 @@ replace with your username. use normal R path for `r.rterm.mac` if you didn't in
 
 ### Rstudio
 
-add `.lintr` file to parent working directory such as /hot/user/<username> instead of home (/mnt/.../<username>). <br>This should cover any subdirectories in this folder whether you use R studio or R.
+1. Follow above instructions for installing our lintr.
+
+2. add `.lintr` file to parent working directory such as `/hot/user/<username>` instead of home (`/mnt/.../<username>`). <br>This should cover any subdirectories in this folder whether you use R studio or R.
 
 ## Usage
 
