@@ -10,7 +10,7 @@ Notes:
 - Update the function name in the `new_linter.R` and its `test-new_linter.R` if you modified a linter file
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
-- Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section from "Home"
+- Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
 ## Parsing
 
 ### Getting parse data
@@ -48,3 +48,31 @@ pretty = TRUE option to pretty-indent the XML output.<br>&ensp;_[r-lib Note:](ht
 Additional Reading:
 * familiarize yourself with concepts related to parsing, levers, etc. See [crafting interpreters](https://craftinginterpreters.com/contents.html)
 * [language grammar (available tokens) in lexer](https://github.com/r-devel/r-svn/blob/master/src/main/gram.y#L395-L412)
+
+## Testing
+
+**Resources:**
+* [Testing Basics](https://r-pkgs.org/testing-basics.html)
+* [Testing Design](https://r-pkgs.org/testing-design.html) 
+
+### Configuration
+
+#### CICD Config
+Change the linter settings for the tests run in CICD
+```
+tests/testthat/dummy_packages/package/lintr_test_config
+```
+
+Configure linters for `lint-changed-files` workflow in `.lintr_new`
+
+### Local Testing
+
+Reload changes to package
+```
+devtools::load_all()
+```
+
+Test package
+```
+devtools::check()
+```
