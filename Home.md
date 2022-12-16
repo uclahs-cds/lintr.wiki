@@ -76,31 +76,3 @@ devtools::install("/absolute/path/to/lintr")
 ```
 lintr::lint_package(path = ".")
 ```
-
-## Testing
-
-**Resources:**
-* [Testing Basics](https://r-pkgs.org/testing-basics.html)
-* [Testing Design](https://r-pkgs.org/testing-design.html) 
-
-### Configuration
-
-#### CICD Config
-Change the linter settings for the tests run in CICD
-```
-tests/testthat/dummy_packages/package/lintr_test_config
-```
-
-Configure linters for `lint-changed-files` workflow in `.lintr_new`
-
-### Local Testing
-
-Reload changes to package
-```
-devtools::load_all()
-```
-
-Test package
-```
-devtools::check()
-```
