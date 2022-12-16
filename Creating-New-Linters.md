@@ -10,8 +10,7 @@ Notes:
 - Update the function name in the `new_linter.R` and its `test-new_linter.R` if you modified a linter file
 - Add linter to DESCRIPTION under the `Collate` field 
 - Add linter to list with tags in `linters.csv`
-- Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section below
-
+- Auto-generate `.Rd` and NAMESPACE files using instructions in "local testing" section from "Home"
 ## Parsing
 
 ### Getting parse data
