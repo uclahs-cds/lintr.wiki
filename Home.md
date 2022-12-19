@@ -34,6 +34,7 @@ mamba install r-languageserver
 ##### Mac
 replace with your username. use normal R path for `r.rterm.mac` if you didn't install radian.
 ```
+{
     "r.rpath.mac": "/Users/<username>/miniconda3/envs/r_env/bin/R",
     "r.rterm.mac": "/Users/<username>/miniconda3/envs/r_env/bin/radian",
     "r.bracketedPaste": true,
@@ -47,7 +48,8 @@ replace with your username. use normal R path for `r.rterm.mac` if you didn't in
     "editor.bracketPairColorization.enabled": true,
     "editor.guides.bracketPairs": "active",
     "editor.detectIndentation": false,
-    "editor.renderWhitespace": "all",
+    "editor.renderWhitespace": "all"
+}
 ```
 
 
