@@ -48,7 +48,6 @@ replace with your username. use normal R path for `r.rterm.mac` if you didn't in
     "editor.guides.bracketPairs": "active",
     "editor.detectIndentation": false,
     "editor.renderWhitespace": "all",
-    "indentRainbow.lightIndicatorStyleLineWidth": 4
 ```
 
 
