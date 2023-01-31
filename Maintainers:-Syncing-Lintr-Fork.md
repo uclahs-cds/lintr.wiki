@@ -9,8 +9,9 @@ Viewing the changes in `NEWS` is the easiest and most important step to ensure a
 4. create a branch off of `r-lib_upstream` branch where your updates to configuration will be made.
 5. compare changes or create PR based off `uclahs-cds/lintr` `master` (`main`) branch and your new resync branch.
 6. View important changes in `NEWS`, as described below.
-7. Update your resync branch configs to account for any changes since the fork was last synced.
-8. Merge branch into `master` (`main`)
+7. Pull `uclahs-cds/lintr` `master` (`main`) changes into your resync branch.
+8. Update your resync branch configs to account for any changes since the fork was last synced.
+9. Merge branch into `master` (`main`)
 
 
 ### Check News
