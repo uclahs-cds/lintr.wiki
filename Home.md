@@ -1,8 +1,8 @@
 Welcome to the lintr wiki!
 
 For Everyone:
-- Installation
-- Usage
+- [Installation](https://github.com/uclahs-cds/lintr/wiki/Guide:-Installation)
+- [Usage](https://github.com/uclahs-cds/lintr/wiki/Guide:-Usage)
 
 For Maintainers:
 - BL Style Guide
