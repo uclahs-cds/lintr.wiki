@@ -1,3 +1,5 @@
+# Syncing the Lintr Fork
+
 There are multiple ways to sync the fork up with the r-lib upstream. This is one method. 
 
 Viewing the changes in `NEWS` is the easiest and most important step to ensure any new linters do not conflict with our lab standards. 
