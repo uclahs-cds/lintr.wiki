@@ -5,7 +5,7 @@
 2. Install from GitHub repo
     - from master/main branch
     ```
-    Rscript -e 'remotes::install_github("uclahs-cds/lintr)'
+    Rscript -e 'remotes::install_github("uclahs-cds/lintr")'
     ```
     - install a specific branch/tag. use if changes not merged. You can also use it to install an old release branch/tag.
     ```
